@@ -1,10 +1,12 @@
 <p align="center"><img src="assets/hero.svg" width="804" alt="Omar Ihab. Digital hardware and signal processing. Communications and Information Engineering, Zewail City. An animated waveform shows the ARM-1 processor adding 5 and 3, and a display showing 08."></p>
 
-I'm a third-year Communications and Information Engineering student at Zewail City, Egypt. My work covers processor design in SystemVerilog, PCB design, and signal processing in MATLAB.
+I'm a third-year Communications and Information Engineering student at Zewail City, Egypt. My work covers processor design in SystemVerilog, PCB design, and signal processing in MATLAB. You can reach me on [LinkedIn](https://www.linkedin.com/in/omar-ihab-6142b3322).
 
 ## Projects
 
 <p align="center"><a href="https://github.com/OmarIhabShehab/8-Bit-Microprocessor-PCB-SystemVerilog"><img src="assets/arm1.svg" width="804" alt="ARM-1, an 8-bit processor designed in Logisim, written in SystemVerilog and built as a board. Six instructions, six control states, 78 testbench checks passing."></a></p>
+
+<p align="center"><a href="https://github.com/OmarIhabShehab/CoilGun"><img src="assets/coilgun.svg" width="804" alt="Coil gun, modelled, built and filmed. Field theory and CST simulation checked on video. Six launches measured, the fastest at 1.11 metres per second, with an average error of 5.5% for the best model. I did the hardware."></a></p>
 
 <p align="center">
   <a href="https://github.com/OmarIhabShehab/32-Bit-Pipelined-Processor"><img src="assets/pipeline.svg" width="400" alt="32-bit pipelined processor in SystemVerilog: five stages for a subset of ARM instructions, with forwarding, stalls and branch flushing."></a>
