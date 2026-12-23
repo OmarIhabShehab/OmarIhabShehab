@@ -1,16 +1,23 @@
-## Hi there 👋
+<p align="center"><img src="assets/hero.svg" width="804" alt="Omar Ihab. Digital hardware and signal processing. Communications and Information Engineering, Zewail City. An animated waveform shows the ARM-1 processor adding 5 and 3, and a display showing 08."></p>
 
-<!--
-**OmarIhabShehab/OmarIhabShehab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year Communications and Information Engineering student at Zewail City, Egypt. My work covers processor design in SystemVerilog, PCB design, and signal processing in MATLAB.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><a href="https://github.com/OmarIhabShehab/8-Bit-Microprocessor-PCB-SystemVerilog"><img src="assets/arm1.svg" width="804" alt="ARM-1, an 8-bit processor designed in Logisim, written in SystemVerilog and built as a board. Six instructions, six control states, 78 testbench checks passing."></a></p>
+
+<p align="center">
+  <a href="https://github.com/OmarIhabShehab/32-Bit-Pipelined-Processor"><img src="assets/pipeline.svg" width="400" alt="32-bit pipelined processor in SystemVerilog: five stages for a subset of ARM instructions, with forwarding, stalls and branch flushing."></a>
+  <a href="https://github.com/OmarIhabShehab/DSP-ECG-Denoising-Speech-Equalizer"><img src="assets/ecg.svg" width="400" alt="ECG denoising and equalizer in MATLAB: FIR and IIR filters for real heart recordings, and a 7-band equalizer for speech."></a>
+  <a href="https://github.com/OmarIhabShehab/PAM-Matched-Filter-BER-Analysis"><img src="assets/pam.svg" width="400" alt="PAM matched-filter receivers in MATLAB and Simulink: 2-PAM and 4-PAM over a noisy channel, compared with theory."></a>
+  <a href="https://github.com/OmarIhabShehab/Sensor-Signal-Conditioning-Circuit"><img src="assets/sensor.svg" width="400" alt="Thermocouple conditioning with Simulink and Proteus: an analog circuit for a K-type sensor, built and measured."></a>
+</p>
+
+These are team projects from my engineering courses. Each repository has the source files and the full report.
+
+## On GitHub
+
+<p align="center">
+  <a href="https://github.com/OmarIhabShehab?tab=repositories"><img src="assets/recent.svg" width="400" alt="My most recently updated repositories"></a>
+  <img src="assets/languages.svg" width="400" alt="Share of each programming language across my repositories">
+</p>
