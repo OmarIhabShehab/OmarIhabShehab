@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/hero.svg" width="804" alt="Omar Ihab. Digital hardware and signal processing. Communications and Information Engineering, Zewail City. An animated waveform shows the ARM-1 processor adding 5 and 3, and a display showing 08."></p>
 
-I'm a third-year Communications and Information Engineering student at Zewail City, Egypt. My work covers processor design in SystemVerilog, PCB design, and signal processing in MATLAB. You can reach me on [LinkedIn](https://www.linkedin.com/in/omar-ihab-6142b3322).
+I'm a third-year Communications and Information Engineering student at Zewail City, Egypt. My work covers processor design in SystemVerilog, PCB design, and signal processing in MATLAB. You can reach me on [LinkedIn](https://www.linkedin.com/in/omarihabshehab).
 
 ## Projects
 
