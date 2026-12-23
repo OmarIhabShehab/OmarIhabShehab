@@ -10,6 +10,8 @@ I'm a third-year Communications and Information Engineering student at Zewail Ci
 
 <p align="center"><a href="https://github.com/OmarIhabShehab/integral-transforms-as-spectral-expansions"><img src="assets/transforms.svg" width="804" alt="Integral transforms. Fourier, Laplace, Hankel and Mellin, derived from one formula. Nine results checked numerically, 42 pages of derivations and an animated talk of 109 steps. The picture shows the poles of a solution merging into a branch cut."></a></p>
 
+<p align="center"><a href="https://github.com/OmarIhabShehab/ghost-shift"><img src="assets/ghostshift.svg" width="804" alt="Ghost Shift, a CPU scheduler you can play. Each ghost is a process and you are the CPU. Four scheduling policies, five floors and 68,100 scheduling checks, written in C++17. The picture shows a shift under shortest remaining time first, with its Gantt chart."></a></p>
+
 <p align="center">
   <a href="https://github.com/OmarIhabShehab/32-Bit-Pipelined-Processor"><img src="assets/pipeline.svg" width="400" alt="32-bit pipelined processor in SystemVerilog: five stages for a subset of ARM instructions, with forwarding, stalls and branch flushing."></a>
   <a href="https://github.com/OmarIhabShehab/DSP-ECG-Denoising-Speech-Equalizer"><img src="assets/ecg.svg" width="400" alt="ECG denoising and equalizer in MATLAB: FIR and IIR filters for real heart recordings, and a 7-band equalizer for speech."></a>
