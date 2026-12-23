@@ -12,6 +12,8 @@ I'm a third-year Communications and Information Engineering student at Zewail Ci
 
 <p align="center"><a href="https://github.com/OmarIhabShehab/ghost-shift"><img src="assets/ghostshift.svg" width="804" alt="Ghost Shift, a CPU scheduler you can play. Each ghost is a process and you are the CPU. Four scheduling policies, five floors and 68,100 scheduling checks, written in C++17. The picture shows a shift under shortest remaining time first, with its Gantt chart."></a></p>
 
+<p align="center"><a href="https://github.com/OmarIhabShehab/antenna-motor-control"><img src="assets/control.svg" width="804" alt="Antenna and motor control. PI speed control on a real motor, and a lag-lead design for an antenna in MATLAB and Simulink. Overshoot fell from 10.3% to 3.5%, the Arduino control loop runs every 0.01 seconds, and 95 numbers are checked. The picture shows the test bench, the measured motor speed and the antenna turning."></a></p>
+
 <p align="center">
   <a href="https://github.com/OmarIhabShehab/32-Bit-Pipelined-Processor"><img src="assets/pipeline.svg" width="400" alt="32-bit pipelined processor in SystemVerilog: five stages for a subset of ARM instructions, with forwarding, stalls and branch flushing."></a>
   <a href="https://github.com/OmarIhabShehab/DSP-ECG-Denoising-Speech-Equalizer"><img src="assets/ecg.svg" width="400" alt="ECG denoising and equalizer in MATLAB: FIR and IIR filters for real heart recordings, and a 7-band equalizer for speech."></a>
